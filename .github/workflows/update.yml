@@ -1,0 +1,38 @@
+name: 앱 버전 갱신
+
+on:
+  schedule:
+    - cron: "41 20 * * *" # 한국 시각 05:41
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: 최신 릴리스 확인
+        id: check
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 .github/scripts/update_casks.py
+
+      - name: 바뀐 버전 올리기
+        run: |
+          git diff --quiet -- Casks && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "앱 버전을 최신 릴리스에 맞춤" -- Casks
+          git push
+
+      - name: 읽지 못한 앱 알림
+        if: steps.check.outcome == 'failure'
+        run: exit 1

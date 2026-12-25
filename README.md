@@ -41,8 +41,7 @@ brew uninstall --cask hossam-repo-sync
 
 ## 새 버전 반영
 
-앱의 새 릴리스를 낸 뒤 `Casks/<설치 이름>.rb`의 `version`과 `sha256`을 고쳐 push함. SHA-256 값은 아래 명령으로 봄
+GitHub Actions가 하루 한 번(한국 시각 05:41 무렵) 앱마다 최신 릴리스를 보고 `Casks/`의 `version`과 `sha256`을 고쳐 push함. 바로 반영하려면 Actions 화면에서 「앱 버전 갱신」을 실행함
 
-```sh
-gh release view -R leekh4232/<저장소> --json assets --jq '.assets[] | .name + " " + .digest'
-```
+- 릴리스 태그는 `v0.1.0` 형식이어야 하고, 릴리스 파일의 이름이 바뀌면 `Casks/<설치 이름>.rb`의 `url`을 직접 고쳐야 함
+- 저장소에 60일 동안 활동이 없으면 GitHub이 예약 실행을 끔. Actions 화면에서 다시 켤 수 있음
