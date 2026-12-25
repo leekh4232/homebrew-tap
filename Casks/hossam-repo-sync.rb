@@ -2,8 +2,7 @@ cask "hossam-repo-sync" do
   version "0.24.0"
   sha256 "6b972b08e21871ee99957ff30560ce17169d38c25dd8768f94eea77bf3399849"
 
-  url "https://github.com/leekh4232/hossam-repo-sync/releases/download/v#{version}/hossam-repo-sync-macos-arm64.zip",
-      verified: "github.com/leekh4232/"
+  url "https://github.com/leekh4232/hossam-repo-sync/releases/download/v#{version}/hossam-repo-sync-macos-arm64.zip"
   name "Hossam Repo Sync"
   desc "Git repository manager and synchroniser"
   homepage "https://hrs.hossam.kr/"

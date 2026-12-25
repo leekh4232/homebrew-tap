@@ -5,8 +5,7 @@ cask "hossam-firewall" do
   sha256 arm:   "d79bf10ab72b1f1b4c576b0c6aa7e59fb28732ad05545cae1fa9bedd3837fb26",
          intel: "51d8f7f98035fbdd84decbe0771bcea83db3dc9b23ced6b3b5bbe4a3a757f301"
 
-  url "https://github.com/leekh4232/hossam-firewall/releases/download/v#{version}/hossam-firewall-macos-#{arch}.zip",
-      verified: "github.com/leekh4232/"
+  url "https://github.com/leekh4232/hossam-firewall/releases/download/v#{version}/hossam-firewall-macos-#{arch}.zip"
   name "Hossam Firewall"
   desc "Blocked port diagnosis and firewall manager"
   homepage "https://hfw.hossam.kr/"

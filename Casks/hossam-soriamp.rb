@@ -2,8 +2,7 @@ cask "hossam-soriamp" do
   version "0.5.0"
   sha256 "c157639d68dc79d2ba889d20593188d9f8aaa671f79c2dd9082e3d298b837682"
 
-  url "https://github.com/leekh4232/hossam-soriamp/releases/download/v#{version}/Hossam-SoriAmp-#{version}.zip",
-      verified: "github.com/leekh4232/"
+  url "https://github.com/leekh4232/hossam-soriamp/releases/download/v#{version}/Hossam-SoriAmp-#{version}.zip"
   name "Hossam SoriAmp"
   desc "Classic-style music player"
   homepage "https://soriamp.hossam.kr/"

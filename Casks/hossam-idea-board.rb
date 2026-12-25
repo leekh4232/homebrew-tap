@@ -2,8 +2,7 @@ cask "hossam-idea-board" do
   version "0.0.6"
   sha256 "e6624c7ba0a5bba27f6a8be451bf1394dc629375fd977262c5a3bee96a4cff91"
 
-  url "https://github.com/leekh4232/hossam-idea-board/releases/download/v#{version}/hossam-idea-board-macos-arm64.dmg",
-      verified: "github.com/leekh4232/"
+  url "https://github.com/leekh4232/hossam-idea-board/releases/download/v#{version}/hossam-idea-board-macos-arm64.dmg"
   name "Hossam Idea Board"
   desc "AI-assisted sticky note board and mind map"
   homepage "https://hib.hossam.kr/"

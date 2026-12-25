@@ -2,8 +2,7 @@ cask "hossam-text2epub" do
   version "0.2.0"
   sha256 "29cf6a17b76f8dc02a12c39f0159c1bb66e0aafcd0038d2256795ab73cf69c89"
 
-  url "https://github.com/leekh4232/hossam-text2epub/releases/download/v#{version}/Hossam-Text2Epub-macos-arm64.zip",
-      verified: "github.com/leekh4232/"
+  url "https://github.com/leekh4232/hossam-text2epub/releases/download/v#{version}/Hossam-Text2Epub-macos-arm64.zip"
   name "Hossam Text2Epub"
   desc "Converts Markdown and text manuscripts to EPUB"
   homepage "https://txt2epub.hossam.kr/"
