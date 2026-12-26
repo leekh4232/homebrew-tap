@@ -1,6 +1,6 @@
 cask "hossam-site-manager" do
-  version "0.12.3"
-  sha256 "8afc0ea56be99280ec1c128a042f57410e229e7b99a9ca0e436e6eccc81944f0"
+  version "0.12.5"
+  sha256 "26e4bb6d9d4870c51d1986a14482a8465c4abcc076235af27b1721d9ebec35c9"
 
   url "https://github.com/leekh4232/hossam-site-manager/releases/download/v#{version}/hossam-site-manager-macos-arm64.zip"
   name "Hossam Site Manager"
