@@ -31,7 +31,9 @@ def update(path):
     version, digests = latest(repo)
     if version == VERSION.search(text)[0]:
         return
-    arches = dict(re.findall(r'(arm|intel): "([a-z]\w*)"', text))
+    # sha256 줄에도 arm:과 intel:이 있으므로 arch 줄에서만 읽는다
+    arch_line = re.search(r"^ *arch .*$", text, re.M)
+    arches = dict(re.findall(r'(arm|intel): "(\w+)"', arch_line[0])) if arch_line else {}
 
     def digest(match):
         name = filename.replace("#{version}", version).replace("#{arch}", arches.get(match[1], ""))
