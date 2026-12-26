@@ -5,7 +5,7 @@ cask "hossam-soriamp" do
   url "https://github.com/leekh4232/hossam-soriamp/releases/download/v#{version}/Hossam-SoriAmp-#{version}.zip"
   name "Hossam SoriAmp"
   desc "Classic-style music player"
-  homepage "https://soriamp.hossam.kr/"
+  homepage "https://hossam.kr/apps/hossam-soriamp/"
 
   auto_updates true
   depends_on macos: :sonoma

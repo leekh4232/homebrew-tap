@@ -5,7 +5,7 @@ cask "hossam-text2epub" do
   url "https://github.com/leekh4232/hossam-text2epub/releases/download/v#{version}/Hossam-Text2Epub-macos-arm64.zip"
   name "Hossam Text2Epub"
   desc "Converts Markdown and text manuscripts to EPUB"
-  homepage "https://txt2epub.hossam.kr/"
+  homepage "https://hossam.kr/apps/hossam-text2epub/"
 
   auto_updates true
   depends_on arch: :arm64

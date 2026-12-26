@@ -8,7 +8,7 @@ cask "hossam-firewall" do
   url "https://github.com/leekh4232/hossam-firewall/releases/download/v#{version}/hossam-firewall-macos-#{arch}.zip"
   name "Hossam Firewall"
   desc "Blocked port diagnosis and firewall manager"
-  homepage "https://hfw.hossam.kr/"
+  homepage "https://hossam.kr/apps/hossam-firewall/"
 
   depends_on macos: :ventura
 

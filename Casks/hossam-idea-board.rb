@@ -5,7 +5,7 @@ cask "hossam-idea-board" do
   url "https://github.com/leekh4232/hossam-idea-board/releases/download/v#{version}/hossam-idea-board-macos-arm64.dmg"
   name "Hossam Idea Board"
   desc "AI-assisted sticky note board and mind map"
-  homepage "https://hib.hossam.kr/"
+  homepage "https://hossam.kr/apps/hossam-idea-board/"
 
   auto_updates true
   depends_on arch: :arm64

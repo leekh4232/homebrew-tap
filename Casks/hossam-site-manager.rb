@@ -5,7 +5,7 @@ cask "hossam-site-manager" do
   url "https://github.com/leekh4232/hossam-site-manager/releases/download/v#{version}/hossam-site-manager-macos-arm64.zip"
   name "Hossam Site Manager"
   desc "Runs and manages local development sites"
-  homepage "https://hsm.hossam.kr/"
+  homepage "https://hossam.kr/apps/hossam-site-manager/"
 
   auto_updates true
   depends_on arch: :arm64

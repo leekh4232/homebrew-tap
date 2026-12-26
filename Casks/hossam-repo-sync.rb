@@ -5,7 +5,7 @@ cask "hossam-repo-sync" do
   url "https://github.com/leekh4232/hossam-repo-sync/releases/download/v#{version}/hossam-repo-sync-macos-arm64.zip"
   name "Hossam Repo Sync"
   desc "Git repository manager and synchroniser"
-  homepage "https://hrs.hossam.kr/"
+  homepage "https://hossam.kr/apps/hossam-repo-sync/"
 
   auto_updates true
   depends_on arch: :arm64
