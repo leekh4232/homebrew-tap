@@ -1,6 +1,6 @@
 cask "hossam-idea-board" do
-  version "0.0.6"
-  sha256 "e6624c7ba0a5bba27f6a8be451bf1394dc629375fd977262c5a3bee96a4cff91"
+  version "0.0.7"
+  sha256 "f4f2c91e390513c8f398fe8030d2ea63b991cb5af44bd7cfc4f98a2fc16b95ef"
 
   url "https://github.com/leekh4232/hossam-idea-board/releases/download/v#{version}/hossam-idea-board-macos-arm64.dmg"
   name "Hossam Idea Board"
