@@ -1,6 +1,6 @@
 cask "hossam-android-drive" do
-  version "0.1.5"
-  sha256 "3ca79778d8f7777a7439ae142f4b656f368f0415155982dc872160b641d8a079"
+  version "0.1.6"
+  sha256 "8d6be923dc379ad3fa492315b2ce1d68f453a1154617af47c748c8b721199c82"
 
   url "https://github.com/leekh4232/hossam-android-drive/releases/download/v#{version}/Hossam-Android-Drive-#{version}.zip"
   name "Hossam Android Drive"
