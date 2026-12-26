@@ -1,6 +1,6 @@
 cask "hossam-soriamp" do
-  version "0.5.0"
-  sha256 "c157639d68dc79d2ba889d20593188d9f8aaa671f79c2dd9082e3d298b837682"
+  version "0.5.4"
+  sha256 "43f4e47f528b7e2e41e6b8f5294c9945138c4eeb4cb06a03dc1889b39d07eb31"
 
   url "https://github.com/leekh4232/hossam-soriamp/releases/download/v#{version}/Hossam-SoriAmp-#{version}.zip"
   name "Hossam SoriAmp"
