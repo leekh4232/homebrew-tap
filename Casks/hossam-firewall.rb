@@ -18,5 +18,8 @@ cask "hossam-firewall" do
     Apple 개발자 서명이 없는 앱이라 처음 열 때 macOS가 막습니다.
     이 앱을 믿고 쓰려면 아래 명령을 한 번 실행하세요.
       xattr -dr com.apple.quarantine "#{appdir}/Hossam Firewall.app"
+
+    앱을 지워도 이 앱이 바꾼 방화벽 규칙은 남습니다.
+    지우기 전에 앱의 「변경 기록」에서 되돌리세요.
   EOS
 end
