@@ -1,6 +1,6 @@
 cask "hossam-repo-sync" do
-  version "0.25.4"
-  sha256 "2f709ed65ed61c3902a059fdd691deb35ab9b38e999fb5ddb9dc2aa96cf95154"
+  version "0.25.5"
+  sha256 "4dcb974ab176b29760965b5cd99fbcdaefb867f205466b6b54030945fa14c2dd"
 
   url "https://github.com/leekh4232/hossam-repo-sync/releases/download/v#{version}/hossam-repo-sync-macos-arm64.zip"
   name "Hossam Repo Sync"
