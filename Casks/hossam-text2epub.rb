@@ -1,6 +1,6 @@
 cask "hossam-text2epub" do
-  version "0.2.7"
-  sha256 "16559096a2d8a185e4621d16d035c2534f76fcf4aca6d4151a21494f40fbc6f8"
+  version "0.2.8"
+  sha256 "354c8001a9f3bbd53c95b39abf89c0d84d7da736a849126372d4e8d3717ef20a"
 
   url "https://github.com/leekh4232/hossam-text2epub/releases/download/v#{version}/Hossam-Text2Epub-macos-arm64.zip"
   name "Hossam Text2Epub"
