@@ -1,9 +1,9 @@
 cask "hossam-firewall" do
   arch arm: "arm64", intel: "x64"
 
-  version "0.1.4"
-  sha256 arm:   "7641ea11c541cc3dc37209011af9a7fcded10f6c7413b6ec8afd9ff6b5840a45",
-         intel: "c4d79efdc6cb22550f98b2ab4a4965493069c6e0fec13dc06639411229379ec1"
+  version "0.1.5"
+  sha256 arm:   "69e1323036de0363020100318cb907d79636d77c471d5351c98f47c290297ccc",
+         intel: "2bf6997b2f406e67329bfa9513a393d396bfd9558a36d0b04b6399045b40dbd7"
 
   url "https://github.com/leekh4232/hossam-firewall/releases/download/v#{version}/hossam-firewall-macos-#{arch}.zip"
   name "Hossam Firewall"
