@@ -25,10 +25,10 @@ brew install --cask leekh4232/tap/hossam-repo-sync
 | [Hossam SoriAmp](https://hossam.kr/apps/hossam-soriamp/) | 클래식 스타일 음악 플레이어 | `hossam-soriamp` | Apple Silicon, macOS 14 이상 |
 | [Hossam Firewall](https://hossam.kr/apps/hossam-firewall/) | 막힌 포트의 원인 찾기와 방화벽 관리 | `hossam-firewall` | Apple Silicon, macOS 13 이상 |
 | [말랑말랑 Text2Epub](https://hossam.kr/apps/mallang-text2epub/) | Markdown·TXT 원고를 EPUB 전자책으로 변환 | `mallang-text2epub` | Apple Silicon, macOS 14.4 이상 |
-| [Hossam Android Drive](https://hossam.kr/apps/hossam-android-drive/) | 안드로이드 기기의 파일을 Finder에서 바로 사용 | `hossam-android-drive` | Apple Silicon, macOS 13 이상 |
+| [말랑말랑 Andrive](https://hossam.kr/apps/mallang-andrive/) | 안드로이드 기기의 파일을 Finder에서 바로 사용 | `mallang-andrive` | Apple Silicon, macOS 13 이상 |
 | [Hossam Firewall 명령](https://github.com/leekh4232/hossam-firewall#명령) | AI와 스크립트용 방화벽 명령 | `hossam-firewall-cli` | Apple Silicon, macOS 13 이상 |
 
-Android Drive는 기기와 통신하는 구글의 `android-platform-tools`(adb)도 함께 설치함
+말랑말랑 Andrive는 기기와 통신하는 구글의 `android-platform-tools`(adb)도 함께 설치함
 
 ## 처음 열기
 
@@ -46,7 +46,7 @@ xattr -dr com.apple.quarantine "/Applications/Hossam Repo Sync.app"
 
 ## 업데이트와 삭제
 
-Hossam Firewall, Firewall 명령, Android Drive는 `brew update` 뒤에 `brew upgrade --cask <설치 이름>`으로, 나머지 앱은 앱 안의 자동 업데이트로 새 버전을 받음. Text2Epub을 `hossam-text2epub`으로 설치했으면 `brew upgrade` 때 믿을 수 없는 저장소라는 안내가 나올 수 있음. 그때는 `brew trust --cask leekh4232/tap/mallang-text2epub`을 한 번 실행한 뒤 다시 올림. 삭제는 아래 명령으로 함
+Hossam Firewall, Firewall 명령, 말랑말랑 Andrive는 `brew update` 뒤에 `brew upgrade --cask <설치 이름>`으로, 나머지 앱은 앱 안의 자동 업데이트로 새 버전을 받음. Text2Epub을 `hossam-text2epub`으로, Andrive를 `hossam-android-drive`로 설치했으면 `brew upgrade` 때 믿을 수 없는 저장소라는 안내가 나올 수 있음. 그때는 `brew trust --cask leekh4232/tap/mallang-text2epub`이나 `brew trust --cask leekh4232/tap/mallang-andrive`를 한 번 실행한 뒤 다시 올림. 삭제는 아래 명령으로 함
 
 ```sh
 brew uninstall --cask hossam-repo-sync
