@@ -1,6 +1,6 @@
 cask "mallang-site-manager" do
-  version "0"
-  sha256 "0000000000000000000000000000000000000000000000000000000000000000"
+  version "0.12.6"
+  sha256 "faf33a8d179c100b0da148481781ef0eb101d679ad516e6b78424e884b815044"
 
   url "https://github.com/leekh4232/mallang-site-manager/releases/download/v#{version}/mallang-site-manager-macos-arm64.zip"
   name "말랑말랑 Site Manager"
