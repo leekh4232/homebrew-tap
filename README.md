@@ -13,14 +13,14 @@ Homebrew가 없으면 터미널에서 아래 명령을 실행함. 맥의 로그�
 ## 설치
 
 ```sh
-brew install --cask leekh4232/tap/hossam-repo-sync
+brew install --cask leekh4232/tap/mallang-repo-sync
 ```
 
 마지막 이름만 아래 표의 이름으로 바꾸면 됨
 
 | 앱 | 하는 일 | 설치 이름 | 필요한 맥 |
 | --- | --- | --- | --- |
-| [Hossam Repo Sync](https://hossam.kr/apps/hossam-repo-sync/) | Git 저장소 여러 개를 한 창에서 동기화 | `hossam-repo-sync` | Apple Silicon |
+| [말랑말랑 Repo Sync](https://hossam.kr/apps/mallang-repo-sync/) | Git 저장소 여러 개를 한 창에서 동기화 | `mallang-repo-sync` | Apple Silicon |
 | [말랑말랑 Site Manager](https://hossam.kr/apps/mallang-site-manager/) | 로컬 개발 사이트 실행과 관리 | `mallang-site-manager` | Apple Silicon |
 | [말랑말랑 SoriAmp](https://hossam.kr/apps/mallang-soriamp/) | 클래식 스타일 음악 플레이어 | `mallang-soriamp` | Apple Silicon, macOS 14 이상 |
 | [말랑말랑 방화벽](https://hossam.kr/apps/mallang-firewall/) | 막힌 포트의 원인 찾기와 방화벽 관리 | `mallang-firewall` | Apple Silicon, macOS 13 이상 |
@@ -35,7 +35,7 @@ brew install --cask leekh4232/tap/hossam-repo-sync
 Apple 개발자 서명이 없는 앱이라 처음 열 때 macOS가 막음. 이 앱을 믿고 쓰려면 설치가 끝난 뒤 터미널에 나오는 명령을 한 번 실행함. 이 명령은 macOS의 확인 절차를 건너뛰게 하므로 이 저장소로 받은 앱에만 써야 함
 
 ```sh
-xattr -dr com.apple.quarantine "/Applications/Hossam Repo Sync.app"
+xattr -dr com.apple.quarantine "/Applications/mallang-repo-sync.app"
 ```
 
 `mallang-firewall-cli`는 새 버전으로 올린 뒤에도 한 번 더 실행해야 함
@@ -49,7 +49,7 @@ xattr -dr com.apple.quarantine "/Applications/Hossam Repo Sync.app"
 말랑말랑 방화벽, 방화벽 명령, 말랑말랑 Andrive는 `brew update` 뒤에 `brew upgrade --cask <설치 이름>`으로, 나머지 앱은 앱 안의 자동 업데이트로 새 버전을 받음. SoriAmp를 `hossam-soriamp`로, Text2Epub을 `hossam-text2epub`으로, Site Manager를 `hossam-site-manager`로, Andrive를 `hossam-android-drive`로, 방화벽을 `hossam-firewall`이나 `hossam-firewall-cli`로 설치했으면 `brew upgrade` 때 믿을 수 없는 저장소라는 안내가 나올 수 있음. 그때는 `brew trust --cask leekh4232/tap/<설치 이름>`을 위 표의 이름으로 한 번 실행한 뒤 다시 올림. 삭제는 아래 명령으로 함
 
 ```sh
-brew uninstall --cask hossam-repo-sync
+brew uninstall --cask mallang-repo-sync
 ```
 
 ## 새 버전 반영
