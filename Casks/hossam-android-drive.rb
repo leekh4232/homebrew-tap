@@ -8,6 +8,7 @@ cask "hossam-android-drive" do
   homepage "https://hossam.kr/apps/hossam-android-drive/"
 
   depends_on cask: "android-platform-tools"
+  depends_on arch: :arm64
   depends_on macos: :ventura
 
   app "Hossam Android Drive.app"

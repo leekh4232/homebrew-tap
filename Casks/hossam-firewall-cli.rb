@@ -1,15 +1,13 @@
 cask "hossam-firewall-cli" do
-  arch arm: "arm64", intel: "x64"
-
   version "0.1.5"
-  sha256 arm:   "06cda2a2c064c8ee14819cf73bd00155071645a2c23564fae73898b058614767",
-         intel: "0c5372e681c99ffed37613b6fcd6a508ad5b2e451253242066af46bdd235d0a4"
+  sha256 "06cda2a2c064c8ee14819cf73bd00155071645a2c23564fae73898b058614767"
 
-  url "https://github.com/leekh4232/hossam-firewall/releases/download/v#{version}/hossam-firewall-cli-macos-#{arch}.zip"
+  url "https://github.com/leekh4232/hossam-firewall/releases/download/v#{version}/hossam-firewall-cli-macos-arm64.zip"
   name "Hossam Firewall CLI"
   desc "Command-line tool for blocked port diagnosis and firewall management"
   homepage "https://hossam.kr/apps/hossam-firewall/"
 
+  depends_on arch: :arm64
   depends_on macos: :ventura
 
   binary "hossam-firewall"
