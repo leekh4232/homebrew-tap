@@ -8,6 +8,7 @@ cask "hossam-soriamp" do
   homepage "https://hossam.kr/apps/hossam-soriamp/"
 
   auto_updates true
+  depends_on arch: :arm64
   depends_on macos: :sonoma
 
   app "Hossam SoriAmp.app"

@@ -22,7 +22,7 @@ brew install --cask leekh4232/tap/hossam-repo-sync
 | --- | --- | --- | --- |
 | [Hossam Repo Sync](https://hossam.kr/apps/hossam-repo-sync/) | Git 저장소 여러 개를 한 창에서 동기화 | `hossam-repo-sync` | Apple Silicon |
 | [Hossam Site Manager](https://hossam.kr/apps/hossam-site-manager/) | 로컬 개발 사이트 실행과 관리 | `hossam-site-manager` | Apple Silicon |
-| [Hossam SoriAmp](https://hossam.kr/apps/hossam-soriamp/) | 클래식 스타일 음악 플레이어 | `hossam-soriamp` | Apple Silicon·Intel, macOS 14 이상 |
+| [Hossam SoriAmp](https://hossam.kr/apps/hossam-soriamp/) | 클래식 스타일 음악 플레이어 | `hossam-soriamp` | Apple Silicon, macOS 14 이상 |
 | [Hossam Firewall](https://hossam.kr/apps/hossam-firewall/) | 막힌 포트의 원인 찾기와 방화벽 관리 | `hossam-firewall` | Apple Silicon·Intel, macOS 13 이상 |
 | [Hossam Text2Epub](https://hossam.kr/apps/hossam-text2epub/) | Markdown·TXT 원고를 EPUB 전자책으로 변환 | `hossam-text2epub` | Apple Silicon, macOS 14.4 이상 |
 | [Hossam Idea Board](https://hossam.kr/apps/hossam-idea-board/) | AI와 함께 생각을 정리하는 포스트잇 보드와 마인드맵 | `hossam-idea-board` | Apple Silicon, macOS 13 이상 |
