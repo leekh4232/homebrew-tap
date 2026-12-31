@@ -1,4 +1,6 @@
 {
   "hossam-android-drive": "mallang-andrive",
+  "hossam-firewall": "mallang-firewall",
+  "hossam-firewall-cli": "mallang-firewall-cli",
   "hossam-text2epub": "mallang-text2epub"
 }
