@@ -46,7 +46,7 @@ xattr -dr com.apple.quarantine "/Applications/Hossam Repo Sync.app"
 
 ## 업데이트와 삭제
 
-Hossam Firewall, Firewall 명령, Android Drive는 `brew update` 뒤에 `brew upgrade --cask <설치 이름>`으로, 나머지 앱은 앱 안의 자동 업데이트로 새 버전을 받음. 삭제는 아래 명령으로 함
+Hossam Firewall, Firewall 명령, Android Drive는 `brew update` 뒤에 `brew upgrade --cask <설치 이름>`으로, 나머지 앱은 앱 안의 자동 업데이트로 새 버전을 받음. Text2Epub을 `hossam-text2epub`으로 설치했으면 `brew upgrade` 때 믿을 수 없는 저장소라는 안내가 나올 수 있음. 그때는 `brew trust --cask leekh4232/tap/mallang-text2epub`을 한 번 실행한 뒤 다시 올림. 삭제는 아래 명령으로 함
 
 ```sh
 brew uninstall --cask hossam-repo-sync
