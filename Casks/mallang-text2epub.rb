@@ -1,6 +1,6 @@
 cask "mallang-text2epub" do
-  version "0.2.9"
-  sha256 "6b2b7228a98655c9244ccd6143e18bfebb5d08a348f1ed90ae648f5f213c2282"
+  version "0.3.0"
+  sha256 "ad663f73a21c1ef3c3550cc2c62d3ca90c0fcbd26396032a5aca524e66d306d5"
 
   url "https://github.com/leekh4232/mallang-text2epub/releases/download/v#{version}/mallang-text2epub-macos-arm64.zip"
   name "말랑말랑 Text2Epub"
